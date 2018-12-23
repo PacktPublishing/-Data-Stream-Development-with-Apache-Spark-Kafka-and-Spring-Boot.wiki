@@ -1,7 +1,7 @@
 **This page is meant to match the source code with the video.**
 
 * Section 2: 
-* * Video 2.2, [CollectRsvpsAndDisplayOnScreen](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/CollectionTier/CollectRsvpsAndDisplayOnScreen)
+  * Video 2.2, [CollectRsvpsAndDisplayOnScreen](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/CollectionTier/CollectRsvpsAndDisplayOnScreen)
 
 
 The following videos don't have source code attached:
