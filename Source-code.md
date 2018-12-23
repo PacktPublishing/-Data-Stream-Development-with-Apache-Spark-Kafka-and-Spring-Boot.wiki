@@ -21,6 +21,8 @@
     - [SparkKafkaToDStreamToMongoDBCountByWindow](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/AnalysisTier/SparkKafkaToDStreamToMongoDBCountByWindow)
   * Video 4.7:
     - [SparkKafkaToDatasetToMongoDB](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/AnalysisTier/SparkKafkaToDatasetToMongoDB)
+  * Video 4.8:
+    - [SparkKafkaToStructuredStreamingToConsole](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/AnalysisTier/SparkKafkaToStructuredStreamingToConsole)
 
 The following videos don't have source code attached:
 
