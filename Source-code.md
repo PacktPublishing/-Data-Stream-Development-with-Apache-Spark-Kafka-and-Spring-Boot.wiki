@@ -1,11 +1,11 @@
 **This page is meant to match the source code with the video.**
 
 * Section 2: 
-  * Video 2.2, [CollectRsvpsAndDisplayOnScreen](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/CollectionTier/CollectRsvpsAndDisplayOnScreen)
-  * Video 2.5, [CollectRsvpsAndSendToKafka](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/CollectionTier/CollectRsvpsAndSendToKafka)
+  * Video 2.2: [CollectRsvpsAndDisplayOnScreen](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/CollectionTier/CollectRsvpsAndDisplayOnScreen)
+  * Video 2.5: [CollectRsvpsAndSendToKafka](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/CollectionTier/CollectRsvpsAndSendToKafka)
 
 * Section 3
-  * Video 3.3, [MongoDBReactiveWebClientSSE](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/DataAccessTier/MongoDBReactiveWebClientSSE)
+  * Video 3.3, 3.4: [MongoDBReactiveWebClientSSE](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/DataAccessTier/MongoDBReactiveWebClientSSE)
 
 The following videos don't have source code attached:
 
