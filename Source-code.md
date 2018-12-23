@@ -8,8 +8,8 @@
   * Video 3.3, 3.4: [MongoDBReactiveWebClientSSE](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/DataAccessTier/MongoDBReactiveWebClientSSE)
 
 * Section 4
-  * Video 4.4: [SparkKickoffEmpty](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/AnalysisTier/SparkKickoffEmpty)
-               [SparkKickoffWithKafkaUtilsAndMongoDBConnector](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/AnalysisTier/SparkKickoffWithKafkaUtilsAndMongoDBConnector)
+  * Video 4.4: - [SparkKickoffEmpty](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/AnalysisTier/SparkKickoffEmpty)
+               - [SparkKickoffWithKafkaUtilsAndMongoDBConnector](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/AnalysisTier/SparkKickoffWithKafkaUtilsAndMongoDBConnector)
   * Video 4.5: [SparkKafkaToRDDToMongoDB](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/AnalysisTier/SparkKafkaToRDDToMongoDB)
   * Video 4.6: [SparkKafkaToDStreamToMongoDB](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/AnalysisTier/SparkKafkaToDStreamToMongoDB),[SparkKafkaToDStreamToMongoDBCountByWindow](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/AnalysisTier/SparkKafkaToDStreamToMongoDBCountByWindow)
 
