@@ -42,7 +42,7 @@
     - [OpenSSL](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/MessagingQueingTier/OpenSSL)
     - [SSL (certs.bat, server.properties)](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/MessagingQueingTier/SSL)
 
-The following videos don't have source code attached:
+The following videos don't require source code:
 
 * Section 1: Video 1.1, 1.2, 1.3
 * Section 2: Video 2.1, 2.3, 2.4
