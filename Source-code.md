@@ -25,6 +25,10 @@
     - [SparkKafkaToStructuredStreamingToConsole](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/AnalysisTier/SparkKafkaToStructuredStreamingToConsole)
   * Video 4.10:
     - [SparkMLHouses](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/AnalysisTier/SparkMLHouses)
+  * Video 4.11:
+    - [SparkMLOfflineTrainingSaveModelOnDisk](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/AnalysisTier/SparkMLOfflineTrainingSaveModelOnDisk)
+    - [SparkMLLoadModelFromDiskAndOnlineScoring](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/AnalysisTier/SparkMLLoadModelFromDiskAndOnlineScoring)
+    - [SparkMLOnlineTrainingAndScoringRDD](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/AnalysisTier/SparkMLOnlineTrainingAndScoringRDD)
 
 The following videos don't have source code attached:
 
