@@ -35,6 +35,12 @@
 * Section 5
   * Video 5.1:
     - [CollectRsvpsAndSendToKafkaHML](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/CollectionTier/CollectRsvpsAndSendToKafkaHML)
+  * Video 5.3:
+    - [SSL (application.properties, client-ssl.properties)](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/CollectionTier/SSL)
+    - [CollectRsvpsAndSendToKafkaSSL](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/CollectionTier/CollectRsvpsAndSendToKafkaSSL)
+    - [SparkKickoffSSL](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/AnalysisTier/SparkKickoffSSL)
+    - [OpenSSL](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/MessagingQueingTier/OpenSSL)
+    - [SSL (certs.bat, server.properties)](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/MessagingQueingTier/SSL)
 
 The following videos don't have source code attached:
 
@@ -42,4 +48,5 @@ The following videos don't have source code attached:
 * Section 2: Video 2.1, 2.3, 2.4
 * Section 3: Video 3.1, 3.2
 * Section 4: Video 4.1, 4.2, 4.3, 4.9
+* Section 5: Video 5.2
 
