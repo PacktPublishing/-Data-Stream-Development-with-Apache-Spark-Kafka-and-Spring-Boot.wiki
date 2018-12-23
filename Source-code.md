@@ -1,4 +1,4 @@
-**This page is meant to match the source code with the video.**
+**This page is meant to help you to match the videos with the source code**
 
 * Section 2: 
   * Video 2.2: 
