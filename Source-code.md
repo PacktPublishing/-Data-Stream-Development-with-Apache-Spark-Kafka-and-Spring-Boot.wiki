@@ -9,7 +9,8 @@
 
 The following videos don't have source code attached:
 
-Section 1: Video 1.1, 1.2, 1.3
-Section 2: Video 2.1, 2.3, 2.4
-Section 3: Video 3.1, 3.2
+* Section 1: Video 1.1, 1.2, 1.3
+* Section 2: Video 2.1, 2.3, 2.4
+* Section 3: Video 3.1, 3.2
+* Section 4: Video 4.1
 
