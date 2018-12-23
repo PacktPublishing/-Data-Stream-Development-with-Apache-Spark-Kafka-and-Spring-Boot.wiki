@@ -29,6 +29,12 @@
     - [SparkMLOfflineTrainingSaveModelOnDisk](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/AnalysisTier/SparkMLOfflineTrainingSaveModelOnDisk)
     - [SparkMLLoadModelFromDiskAndOnlineScoring](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/AnalysisTier/SparkMLLoadModelFromDiskAndOnlineScoring)
     - [SparkMLOnlineTrainingAndScoringRDD](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/AnalysisTier/SparkMLOnlineTrainingAndScoringRDD)
+  * Video 4.12:
+    - [SparkGraphXKickoff](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/AnalysisTier/SparkGraphXKickoff)
+
+* Section 5
+  * Video 5.1:
+    - [CollectRsvpsAndSendToKafkaHML](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/CollectionTier/CollectRsvpsAndSendToKafkaHML)
 
 The following videos don't have source code attached:
 
