@@ -2,10 +2,11 @@
 
 * Section 2: 
   * Video 2.2, [CollectRsvpsAndDisplayOnScreen](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/CollectionTier/CollectRsvpsAndDisplayOnScreen)
+  * Video 2.5, [CollectRsvpsAndSendToKafka](https://github.com/PacktPublishing/-Data-Stream-Development-with-Apache-Spark-Kafka-and-Spring-Boot/tree/master/CollectionTier/CollectRsvpsAndSendToKafka)
 
 
 The following videos don't have source code attached:
 
 Section 1: Video 1.1, 1.2, 1.3
-Section 2: Video 2.1
+Section 2: Video 2.1, 2.3, 2.4
 
